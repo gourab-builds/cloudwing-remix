@@ -2,6 +2,8 @@
 
 The authorized Cloudwing remix includes its game engine, artwork, world data and resources. After downloading, it runs locally without a network connection. It preserves the original Hummingbird gameplay and offers the optional Quick look mouse/trackpad preference.
 
+**Play online:** [https://cloudwing-remix-gourab.pages.dev/](https://cloudwing-remix-gourab.pages.dev/).
+
 ## Download
 
 Clone `https://github.com/gourab-builds/cloudwing-remix.git` or select **Code → Download ZIP** on GitHub. Extract the ZIP; no package install or compilation is required.

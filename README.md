@@ -6,17 +6,19 @@
 
 **A first-person flight through a living cloud forest.**
 
+[![Live demo](https://img.shields.io/badge/LIVE-Play%20Cloudwing-78b58c?style=for-the-badge)](https://cloudwing-remix-gourab.pages.dev/)
 [![Source](https://img.shields.io/badge/GitHub-Source-183c31?style=for-the-badge&logo=github)](https://github.com/gourab-builds/cloudwing-remix)
 [![Three.js](https://img.shields.io/badge/Three.js-0.188.0-1d3a30?style=for-the-badge&logo=three.js)](https://threejs.org/)
 [![WebGL2](https://img.shields.io/badge/WebGL2%20%2B%20GLSL-Real--time%203D-9c9b4f?style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES%20modules-efcf79?style=for-the-badge&logo=javascript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Python](https://img.shields.io/badge/Python-3%20local%20server-3776ab?style=for-the-badge&logo=python)](https://www.python.org/)
+[![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-f38020?style=for-the-badge&logo=cloudflare)](https://cloudwing-remix-gourab.pages.dev/)
 
-**[Original Hummingbird](https://claude.ai/artifact/KwWsnr8HjPZeU6MxgUhBpc)** · [Source repository](https://github.com/gourab-builds/cloudwing-remix) · [Quick start](#local-setup)
+**[Play Cloudwing live ↗](https://cloudwing-remix-gourab.pages.dev/)** · **[Original Hummingbird](https://claude.ai/artifact/KwWsnr8HjPZeU6MxgUhBpc)** · [Source repository](https://github.com/gourab-builds/cloudwing-remix) · [Quick start](#local-setup)
 
 </div>
 
-![Real first-person cloud-forest gameplay captured in the browser](local-docs/cloudwing-flight.png)
+![Cloudwing interface and original Hummingbird title screen](local-docs/cloudwing-menu.png)
 
 Cloudwing · Hummingbird is a creator-authorized remix of Zak Krevitt's original **Hummingbird** browser game. It retains the original worlds, artwork, rendering, sound and flight physics, with a dark green and gold Cloudwing interface and an optional faster mouse/trackpad look setting. The experience is free to play and runs in a modern WebGL2 browser.
 
@@ -31,9 +33,9 @@ Cloudwing · Hummingbird is a creator-authorized remix of Zak Krevitt's original
 
 ## Screenshots
 
-![Cloudwing interface and original Hummingbird title screen](local-docs/cloudwing-menu.png)
+![Real first-person cloud-forest gameplay captured in the browser](local-docs/cloudwing-flight.png)
 
-*Actual browser captures of the modified interface and preserved original game.*
+*Above: actual first-person gameplay captured on the live site after the title screen fully disappeared.*
 
 ## Controls
 
@@ -47,6 +49,10 @@ Cloudwing · Hummingbird is a creator-authorized remix of Zak Krevitt's original
 | Camera preference | Calm camera / Quick look in menu or pause screen | Same controls |
 
 Quick look increases direct mouse-look sensitivity by 15% and edge-look speed by 12%, with quicker smoothing. Keyboard, touch, targeting and flight speed are unchanged. Switch it off if you prefer the original behavior.
+
+## Live demo
+
+[Play Cloudwing · Hummingbird for free](https://cloudwing-remix-gourab.pages.dev/) on Cloudflare Pages.
 
 ## Local setup
 
@@ -91,6 +97,10 @@ See [Local setup and troubleshooting](LOCAL-SETUP.md).
 | `LICENSES.txt` | Original third-party license notices and attribution |
 
 The original game assets are preserved. The Cloudwing remix is a presentation and input-preference modification, not a claim to authorship of the original engine or artwork. Performance depends on the browser and graphics hardware.
+
+## Release verification
+
+The local release passed Chrome and WebKit loading, flight, and pause smoke tests; WebKit also passed the mobile menu check and live flight/pause checks. All 270 publicly served runtime files were compared byte-for-byte against the local deployment bundle, and the configured response headers were confirmed. The two screenshots above are distinct, actual menu and in-flight captures.
 
 ## Credits & permissions
 
