@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-phase="loading">
+<head>
+<meta charset="utf-8">
+<title>Cloudwing · Hummingbird — A Cloud Forest Flight</title>
+<meta name="description" content="You are a hummingbird, and this is your day: gold in the morning forest, sleeping frogs at the creek, a race above the clouds, and fireflies at night.">
+<meta name="claude:search" content="Hummingbird is a first-person flying game for the browser: one whole day as a hummingbird in a photoreal Costa Rican cloud forest. In the morning you follow golden pollen from flower to flower and turn it into butterflies, at noon you wake a hundred sleeping frogs at a creek, in the evening you race three other hummingbirds above the clouds, and at night you bring fireflies home past an owl. Every friend gives something for your nest, and every world has new feathers for you. A calm 3D nature adventure with nothing to install, grown out of a 20 second Blender film.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#102820">
+<meta name="hummingbird:files" content="json 24977850 air.bin colour.bin coral_petals.jpg drop_leaf.jpg fuchsia.bin great_drop.bin leaf_bromeliad.jpg leaf_fern.jpg leaf_glossy.jpg leaf_paddle.jpg leaf_split.jpg leaf_sprig.jpg leaf_undergrowth.jpg models.json morpho.bin morpho_relief.jpg morpho_wing.jpg other_bird.bin own_beak_wings.bin passionflower.bin pink_flower.bin pink_flower_bell.jpg pink_flower_petal.jpg places.json plants.bin plants.json red_bloom.bin red_petals.jpg second_flower.bin set.bin set.json set_deep.bin set_seen.bin valley.jpg ways.json web.bin">
+<script>
+  const root = document.documentElement; root.lang = 'en'; root.dataset.phase = 'loading'      // some hosts put their own html tag round the page
+  // what main.js cannot say when it did not arrive, or when this browser cannot read it
+  addEventListener('error', (e) => {
+    const lost = e.target.localName === 'script'; if (root.dataset.alive || !(lost || e.message)) return
+    root.dataset.phase = 'trouble'; for (const s of document.querySelectorAll('#cover section')) s.hidden = s.dataset.for !== 'trouble'
+    document.getElementById('trouble').textContent = lost ? 'Part of the forest did not arrive' : 'This browser cannot draw the forest'
+    document.getElementById('remedy').textContent = lost ? 'The connection was interrupted while the game was loading.' : 'The game needs a current version of Chrome, Safari, Firefox or Edge.'
+    const again = document.querySelector('[data-does=reload]'); again.onclick = () => location.reload(); again.focus()
+  }, true)
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231a0c08'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23fff3e4' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cloudwing-skin.css">
+<link rel="icon" href="cloudwing-mark.svg" type="image/svg+xml">
+<script type="importmap">{ "imports": { "three": "./src/three.js" } }</script>
+<link rel="modulepreload" href="src/air.js">
+<link rel="modulepreload" href="src/around.js">
+<link rel="modulepreload" href="src/beads.js">
+<link rel="modulepreload" href="src/bird.js">
+<link rel="modulepreload" href="src/butterflies.js">
+<link rel="modulepreload" href="src/chicks.js">
+<link rel="modulepreload" href="src/colibri.js">
+<link rel="modulepreload" href="src/creature.js">
+<link rel="modulepreload" href="src/drops.js">
+<link rel="modulepreload" href="src/dust.js">
+<link rel="modulepreload" href="src/ears.js">
+<link rel="modulepreload" href="src/encounters.js">
+<link rel="modulepreload" href="src/falls.js">
+<link rel="modulepreload" href="src/finer.js">
+<link rel="modulepreload" href="src/flight.js">
+<link rel="modulepreload" href="src/floor.js">
+<link rel="modulepreload" href="src/flowers.js">
+<link rel="modulepreload" href="src/forest.js">
+<link rel="modulepreload" href="src/glsl.js">
+<link rel="modulepreload" href="src/gold.js">
+<link rel="modulepreload" href="src/ground.js">
+<link rel="modulepreload" href="src/home.js">
+<link rel="modulepreload" href="src/hud.js">
+<link rel="modulepreload" href="src/input.js">
+<link rel="modulepreload" href="src/leader.js">
+<link rel="modulepreload" href="src/lens.js">
+<link rel="modulepreload" href="src/light.js">
+<link rel="modulepreload" href="src/line.js">
+<link rel="modulepreload" href="src/load.js">
+<link rel="modulepreload" href="src/looks.js">
+<link rel="modulepreload" href="src/main.js">
+<link rel="modulepreload" href="src/mantis.js">
+<link rel="modulepreload" href="src/maths.js">
+<link rel="modulepreload" href="src/meadow.js">
+<link rel="modulepreload" href="src/menu.js">
+<link rel="modulepreload" href="src/models.js">
+<link rel="modulepreload" href="src/morning/words.js">
+<link rel="modulepreload" href="src/morpho.js">
+<link rel="modulepreload" href="src/nest.js">
+<link rel="modulepreload" href="src/pace.js">
+<link rel="modulepreload" href="src/pair.js">
+<link rel="modulepreload" href="src/petals.js">
+<link rel="modulepreload" href="src/plants.js">
+<link rel="modulepreload" href="src/poses.js">
+<link rel="modulepreload" href="src/self.js">
+<link rel="modulepreload" href="src/set.js">
+<link rel="modulepreload" href="src/silk.js">
+<link rel="modulepreload" href="src/skin.js">
+<link rel="modulepreload" href="src/snail.js">
+<link rel="modulepreload" href="src/sound.js">
+<link rel="modulepreload" href="src/stage.js">
+<link rel="modulepreload" href="src/store.js">
+<link rel="modulepreload" href="src/story.js">
+<link rel="modulepreload" href="src/sunmap.js">
+<link rel="modulepreload" href="src/targets.js">
+<link rel="modulepreload" href="src/three.js">
+<link rel="modulepreload" href="src/trail.js">
+<link rel="modulepreload" href="src/valley.js">
+<link rel="modulepreload" href="src/water.js">
+<link rel="modulepreload" href="src/words.js">
+<link rel="modulepreload" href="src/worlds/morning.js">
+<link rel="modulepreload" href="src/worlds.js">
+<link rel="modulepreload" href="src/young.js">
+</head>
+<body>
+<div id="frame"><canvas id="view" tabindex="-1" role="img" aria-label="The cloud forest through the eyes of a hummingbird"></canvas></div>
+
+<div id="hud">
+  <div id="skin-hud-brand"><img src="cloudwing-mark.svg" alt=""><div><strong>Cloudwing<span>.</span></strong><small>Hummingbird · Zak Krevitt</small></div></div>
+  <svg id="ring" width="2" height="2" overflow="visible" aria-hidden="true"><circle class="shade" r="9"/><circle class="track" r="9"/><circle class="tank" r="9" transform="rotate(-90)"/><circle class="under" r="17" transform="rotate(-90)"/><circle class="pits" r="17" transform="rotate(-90)"/><circle class="beads" r="17" transform="rotate(-90)"/></svg>
+  <span id="gain" aria-hidden="true"></span>
+  <div id="tally">
+    <p id="count"><b></b> <span></span></p>
+    <div id="way" aria-hidden="true"></div>
+    <p id="far"></p>
+    <p id="found" role="status"></p>
+  </div>
+  <p id="line" role="status"></p>
+  <div id="tools">
+    <button type="button" class="tool" data-does="sound" aria-label="Sound" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><g class="on"><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></g><g class="off"><path d="m16.5 14.5 5-5"/><path d="m16.5 9.5 5 5"/></g></svg></button>
+    <button type="button" class="tool" data-does="pause" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1"/><rect x="5" y="3" width="5" height="18" rx="1"/></svg></button>
+  </div>
+</div>
+
+<main id="cover">
+  <section data-for="loading menu">
+    <div class="skin-menu-brand"><img src="cloudwing-mark.svg" alt=""><div><strong>Cloudwing<span>.</span></strong><small>A Hummingbird experience</small></div></div>
+    <h1 id="name">Hummingbird</h1>
+    <p class="lead" id="lead">Follow the gold through the cloud forest. Every grain you bring to a flower becomes a butterfly. Send a hundred of them to the valley.</p>
+    <p class="lead" id="best"></p>
+    <div class="row"><button type="button" class="go" data-does="play" aria-live="polite" disabled>Loading</button><div id="worlds" role="group" aria-label="When to fly"></div></div>
+    <div id="feathers" role="group" aria-label="Your feathers"></div>
+    <progress max="1" value="0" aria-label="Loading the forest"></progress>
+    <p class="how"></p>
+    <p class="skin-inline-credit">Original <a href="https://claude.ai/artifact/KwWsnr8HjPZeU6MxgUhBpc" target="_blank" rel="noopener noreferrer">Hummingbird</a> by <a href="https://x.com/zak_krevitt" target="_blank" rel="noopener noreferrer">Zak Krevitt</a> · inspired by <a href="https://github.com/Zambrini/squirrel-view-opus-5-6" target="_blank" rel="noopener noreferrer">Daniel Zambrini</a>.</p>
+  </section>
+  <section data-for="paused" aria-labelledby="rest" hidden>
+    <h2 id="rest">Paused</h2>
+    <p class="lead" id="now"></p>
+    <p class="how"></p>
+    <div class="row"><button type="button" class="go" data-does="resume">Continue</button><button type="button" class="quiet" data-does="again">Start over</button><button type="button" class="quiet" id="else" data-does="leave" hidden>Another time of day</button></div>
+  </section>
+  <section data-for="results" aria-labelledby="title" hidden>
+    <div id="said">
+      <h2 id="title"></h2>
+      <p class="lead" id="text"></p>
+      <p class="lead" id="fresh"></p>
+      <p class="lead" id="home"></p>
+      <p class="lead" id="tip"></p>
+      <div class="row"><button type="button" class="go" data-does="on" disabled>Loading</button><button type="button" class="quiet" id="again" data-does="again">Fly again</button></div>
+    </div>
+    <p id="from"></p>
+    <ul id="moments"></ul>
+  </section>
+  <section data-for="trouble" aria-labelledby="trouble" hidden>
+    <h2 id="trouble"></h2>
+    <p class="lead" id="remedy"></p>
+    <button type="button" class="go" data-does="reload">Load again</button>
+  </section>
+  <div id="choices"><button type="button" class="choice" data-does="sound" aria-pressed="true">Sound</button><button type="button" class="choice" data-does="calm" aria-pressed="false">Calm camera</button><button type="button" class="choice" data-does="quickMouse" aria-pressed="true" title="Switch off to restore the original mouse and trackpad response">Quick look</button><span class="skin-credit">Original game: Zak Krevitt · Inspiration: Daniel Zambrini · Cloudwing interface: Gourab Dandapat</span></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

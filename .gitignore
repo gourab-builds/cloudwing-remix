@@ -1,0 +1,23 @@
+# Local OS/editor and temporary files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+*.tmp
+# Redundant local verification screenshots (curated README images retained)
+local-docs/chrome.png
+local-docs/webkit.png
+local-docs/cloudwing-webkit.png
+
+# Release staging and local test output
+dist/
+.wrangler/
+node_modules/
+playwright-report/
+test-results/
